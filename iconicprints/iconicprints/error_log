@@ -1,0 +1,8 @@
+[22-Oct-2025 05:49:34 UTC] PHP Fatal error:  Uncaught Error: Class "Cake\ORM\TableRegistry" not found in /srv/cpusers/u25s2222/Review/iconicprints/hash2.php:5
+Stack trace:
+#0 {main}
+  thrown in /srv/cpusers/u25s2222/Review/iconicprints/hash2.php on line 5
+[25-Oct-2025 01:25:10 UTC] PHP Fatal error:  Uncaught Error: Class "Authentication\PasswordHasher\DefaultPasswordHasher" not found in /srv/cpusers/u25s2222/Review/iconicprints/hasher.php:4
+Stack trace:
+#0 {main}
+  thrown in /srv/cpusers/u25s2222/Review/iconicprints/hasher.php on line 4

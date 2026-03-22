@@ -1,0 +1,166 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: #111;
+    background: url("../img/background.jpg") center center / cover no-repeat;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.35);
+    z-index:0;
+}
+
+.hero {
+    text-align: center;
+    padding: 15vh 2rem 5vh 2rem;
+    position: relative;
+    color: #fff;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 6rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 2rem;
+    color: #eee;
+    margin-top: 1rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #ccc;
+    background: rgba(0,0,0,0.5);
+}
+.hero-logo {
+    max-width: 200px;
+    margin-bottom: 2rem;
+}
+
+.cycle-slideshow img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.login-page, .dashboard-page {
+    background: rgba(255,255,255,0.9);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.login-page h1, .dashboard-page h1 {
+    color: #222;
+}
+
+.login-page input, .login-page button,
+.dashboard-page input, .dashboard-page button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.login-page button, .dashboard-page .btn {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.login-page button:hover, .dashboard-page .btn:hover {
+    background-color: #0056b3;
+}
+
+input, textarea, button {
+    background: #fff !important;
+    color: #111 !important;
+    border: 1px solid #ccc !important;
+}
+
+button.btn-primary {
+    background-color: #007BFF !important;
+    color: #fff !important;
+}
+
+button.btn-primary:hover {
+    background-color: #0056b3 !important;
+}
+/* Contact Form Styles */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto; /* centers the whole form horizontally */
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 1;
+}
+
+.contact-form h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #111;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.g-recaptcha {
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.button-wrapper {
+    text-align: center; /* centers the Send Message button */
+}
+
+.btn-submit {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 1rem 3rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 40px;
+    background-color: #007aff;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #005bb5;
+}
+
